@@ -1,10 +1,10 @@
 # DynaNoise Artifact
 
-This repository contains the artifact for the paper titled:
+This repository contains the artifact and reproduction code for:
 
-**DynaNoise: Dynamic Probabilistic Noise Injection for Defending
-Against Membership Inference Attacks**
+**DynaNoise: Dynamic Probabilistic Noise Injection for Defending Against Membership Inference Attacks**
 
+The project includes training and evaluation scripts, membership inference attack evaluation, result files, and figure-generation code for reproducing the main experimental results.
 ## Setup
 
 1. (Optional) Create and activate a virtual environment before installing:
